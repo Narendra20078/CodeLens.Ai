@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gray-950 text-gray-100 antialiased;
+    font-family: 'Inter', sans-serif;
+  }
+  code, pre { font-family: 'JetBrains Mono', monospace; }
+}
+
+@layer utilities {
+  .gradient-text {
+    @apply bg-gradient-to-r from-indigo-400 to-purple-400 bg-clip-text text-transparent;
+  }
+  .hero-bg {
+    background:
+      radial-gradient(ellipse at top left, rgba(99,102,241,0.15) 0%, transparent 50%),
+      radial-gradient(ellipse at bottom right, rgba(168,85,247,0.15) 0%, transparent 50%),
+      #030712;
+  }
+  .scrollbar-thin { scrollbar-width: thin; scrollbar-color: #374151 transparent; }
+  .scrollbar-thin::-webkit-scrollbar { width: 6px; height: 6px; }
+  .scrollbar-thin::-webkit-scrollbar-thumb { background: #374151; border-radius: 3px; }
+}
+
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #374151; border-radius: 4px; }
